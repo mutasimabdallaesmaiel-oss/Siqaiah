@@ -1,0 +1,12 @@
+{
+  "name": "siqaiah-demo-store",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Siqaiah (سقاية) water delivery demo store: customer accounts, support and admin panel. No dependencies.",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "start:lan": "node server.js --lan"
+  }
+}

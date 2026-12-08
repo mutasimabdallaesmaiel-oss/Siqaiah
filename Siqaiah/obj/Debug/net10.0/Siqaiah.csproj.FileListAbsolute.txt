@@ -1,0 +1,16 @@
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\bin\Debug\net10.0\Siqaiah.exe
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\bin\Debug\net10.0\Siqaiah.deps.json
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\bin\Debug\net10.0\Siqaiah.runtimeconfig.json
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\bin\Debug\net10.0\Siqaiah.runtimeconfig.dev.json
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\bin\Debug\net10.0\Siqaiah.dll
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\bin\Debug\net10.0\Siqaiah.pdb
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\Siqaiah.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\Siqaiah.AssemblyInfoInputs.cache
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\Siqaiah.AssemblyInfo.cs
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\Siqaiah.csproj.CoreCompileInputs.cache
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\Siqaiah.dll
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\refint\Siqaiah.dll
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\Siqaiah.pdb
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\Siqaiah.genruntimeconfig.cache
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\ref\Siqaiah.dll
+D:\Projects\Siqaiah-demo-store-v2\Siqaiah-demo-store-v2\Siqaiah\obj\Debug\net10.0\Siqaiah.csproj.Up2Date
